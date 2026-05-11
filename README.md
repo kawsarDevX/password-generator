@@ -1,11 +1,15 @@
-# Password Generator
+# Password Generator 🔐
 
-A simple Python password generator project.
+A simple Python password generator.
 
-Features:
-- Random password generation
+## Features
+- Custom password length
+- Uppercase option
+- Number option
+- Symbol option
 - Password strength checker
 - Input validation
-- Repeat option
 
-Made with Python.
+## Technologies Used
+- Python
+- random module
